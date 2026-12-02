@@ -112,6 +112,7 @@ Happy Coding!
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/harshamanickam123/leetcode-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/harshamanickam123/leetcode-practice/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/harshamanickam123/leetcode-practice/tree/main/0079-word-search/) | Medium |
@@ -201,6 +202,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/harshamanickam123/leetcode-practice/tree/main/0035-search-insert-position/) | Easy |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Sorting
