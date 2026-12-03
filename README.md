@@ -120,6 +120,7 @@ Happy Coding!
 | [0079-word-search](https://github.com/harshamanickam123/leetcode-practice/tree/main/0079-word-search/) | Medium |
 | [0137-single-number-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
+| [0260-single-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0260-single-number-iii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -134,6 +135,7 @@ Happy Coding!
 | [0078-subsets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0137-single-number-ii/) | Medium |
 | [0190-reverse-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/0190-reverse-bits/) | Easy |
+| [0260-single-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0260-single-number-iii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
