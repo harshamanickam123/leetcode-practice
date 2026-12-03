@@ -1,17 +1,10 @@
 class Solution:
     def wordBreak(self, s: str, wordDict: list[str]) -> bool:
-        memo={}
-        def back(ind):
-            if ind==len(s):
-                return True
-            if ind in memo:
-                return memo[ind]
-            for w in wordDict:
-                if s.startswith(w,ind):
-                    if back(ind+len(w)):
-                        memo[ind]=True
-                        return True
-            memo[ind]=False
-            return False
-        return back(0)
-
+        dp=[False]*(len(s)+1)
+        dp[0]=True
+        for i in range(len(s)):
+            if dp[i]:
+                for j in range(i+1,len(s)+1):
+                    if s[i:j] in wordDict:
+                        dp[j]=True
+        return dp[len(s)]
