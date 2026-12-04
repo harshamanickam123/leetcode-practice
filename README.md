@@ -126,6 +126,7 @@ Happy Coding!
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Divide and Conquer
@@ -193,6 +194,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/harshamanickam123/leetcode-practice/tree/main/0079-word-search/) | Medium |
+| [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,6 +229,7 @@ Happy Coding!
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
