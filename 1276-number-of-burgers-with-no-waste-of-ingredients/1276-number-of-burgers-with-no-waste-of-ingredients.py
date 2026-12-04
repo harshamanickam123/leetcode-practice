@@ -4,6 +4,7 @@ class Solution:
             return []
         x=(tomato-2*cheese)//2
         y=cheese-x
-        if x<0 or y<0:
+        if x>=0 and y>=0:
+            return [x,y]
+        else:
             return []
-        return [x,y]
