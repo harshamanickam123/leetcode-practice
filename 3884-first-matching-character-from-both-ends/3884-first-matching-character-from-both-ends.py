@@ -7,8 +7,6 @@ class Solution:
             if s[i]==s[j]:
                 f=True
                 return i
-                i+=1
-                j-=1
             else:
                 f=False
                 i+=1
