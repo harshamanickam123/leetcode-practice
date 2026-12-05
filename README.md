@@ -103,6 +103,7 @@ Happy Coding!
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -149,6 +150,7 @@ Happy Coding!
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -299,4 +301,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
