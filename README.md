@@ -89,6 +89,7 @@ Happy Coding!
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
+| [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -104,6 +105,7 @@ Happy Coding!
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
@@ -133,6 +135,7 @@ Happy Coding!
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -232,6 +235,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
