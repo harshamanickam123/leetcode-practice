@@ -86,6 +86,7 @@ Happy Coding!
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/harshamanickam123/leetcode-practice/tree/main/0076-minimum-window-substring/) | Hard |
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
+| [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -167,6 +168,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
@@ -308,6 +310,7 @@ Happy Coding!
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -317,4 +320,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
