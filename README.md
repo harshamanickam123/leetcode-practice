@@ -145,6 +145,7 @@ Happy Coding!
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
+| [3683-earliest-time-to-finish-one-task](https://github.com/harshamanickam123/leetcode-practice/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
