@@ -174,6 +174,7 @@ Happy Coding!
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/harshamanickam123/leetcode-practice/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
@@ -319,6 +320,7 @@ Happy Coding!
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
