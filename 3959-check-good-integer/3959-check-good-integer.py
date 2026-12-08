@@ -5,7 +5,7 @@ class Solution:
         while n>0:
             d=n%10
             s+=d
-            sq+=d*d
+            sq+=d**2
             n//=10
         if sq-s>=50:
             return True
