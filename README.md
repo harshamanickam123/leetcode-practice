@@ -184,6 +184,7 @@ Happy Coding!
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/harshamanickam123/leetcode-practice/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/harshamanickam123/leetcode-practice/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2652-sum-multiples](https://github.com/harshamanickam123/leetcode-practice/tree/main/2652-sum-multiples/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -296,6 +297,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+| [2413-smallest-even-multiple](https://github.com/harshamanickam123/leetcode-practice/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
