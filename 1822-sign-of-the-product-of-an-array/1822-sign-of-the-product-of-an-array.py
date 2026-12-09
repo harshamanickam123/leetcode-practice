@@ -1,15 +1,9 @@
 class Solution:
     def arraySign(self, nums: list[int]) -> int:
-        def sgfunc(x):
-            if x>0:
-                return 1
-            elif x==0:
-                return 0
-            else:
-                return -1
-            
-        d=1
+        sign=1
         for i in nums:
-            d*=i
-        print(d)
-        return sgfunc(d)
+            if i==0:
+                return 0
+            if i<0:
+                sign*=-1
+        return sign
