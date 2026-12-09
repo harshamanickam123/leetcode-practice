@@ -1,8 +1,13 @@
 class Solution:
     def countPairs(self, nums: List[int], target: int) -> int:
+        nums.sort()
         c=0
-        for i in range(len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]+nums[j]<target:
-                    c+=1
+        l=0
+        r=len(nums)-1
+        while l<r:
+            if nums[l]+nums[r]<target:
+                c+=(r-l)
+                l+=1
+            else:
+                r-=1
         return c
