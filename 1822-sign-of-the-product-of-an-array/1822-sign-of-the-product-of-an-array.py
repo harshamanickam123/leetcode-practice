@@ -5,7 +5,7 @@ class Solution:
                 return 1
             elif x==0:
                 return 0
-            elif x<0:
+            else:
                 return -1
             
         d=1
