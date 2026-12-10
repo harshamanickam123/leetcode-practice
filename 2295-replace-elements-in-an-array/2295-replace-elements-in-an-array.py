@@ -3,9 +3,9 @@ class Solution:
         d={}
         for i in range(len(nums)):
             d[nums[i]]=i
-        for i in range(len(operations)):
-            if operations[i][0] in d:
-                a=d[operations[i][0]]
-                nums[a]=operations[i][1]
-                d[operations[i][1]]=a
+        for i,j in operations:
+            a=d[i] # 0 it is the position where i=operations[i][0]
+            nums[a]=j# 1 replace with j which is 3
+            del d[i]# we have modify the array , so delete the modified value
+            d[j]=a# and we now add the j value in the dic with indices
         return nums
