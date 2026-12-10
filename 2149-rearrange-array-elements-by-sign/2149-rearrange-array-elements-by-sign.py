@@ -1,14 +1,13 @@
 class Solution:
     def rearrangeArray(self, nums: list[int]) -> list[int]:
-        a1=[]
-        a2=[]
-        l=[]
-        for i in nums:
-            if i>0:
-                a1.append(i)
+        a1=[0]*len(nums)
+        i=0
+        j=1
+        for n in nums:
+            if n>0:
+                a1[i]=n
+                i+=2
             else:
-                a2.append(i)
-        for i in range(len(a1)):
-            l.append(a1[i])
-            l.append(a2[i])
-        return l
+                a1[j]=n
+                j+=2
+        return a1
