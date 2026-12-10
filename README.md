@@ -88,6 +88,7 @@ Happy Coding!
 | [0076-minimum-window-substring](https://github.com/harshamanickam123/leetcode-practice/tree/main/0076-minimum-window-substring/) | Hard |
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
 | [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
+| [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
@@ -137,6 +138,7 @@ Happy Coding!
 | [0079-word-search](https://github.com/harshamanickam123/leetcode-practice/tree/main/0079-word-search/) | Medium |
 | [0137-single-number-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
+| [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -279,6 +281,7 @@ Happy Coding!
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
@@ -384,6 +387,7 @@ Happy Coding!
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
@@ -400,4 +404,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
