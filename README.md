@@ -92,6 +92,7 @@ Happy Coding!
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -148,6 +149,7 @@ Happy Coding!
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/harshamanickam123/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -356,6 +358,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [3959-check-good-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/3959-check-good-integer/) | Easy |
