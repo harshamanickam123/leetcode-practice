@@ -152,6 +152,7 @@ Happy Coding!
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshamanickam123/leetcode-practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/harshamanickam123/leetcode-practice/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
