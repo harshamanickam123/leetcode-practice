@@ -203,6 +203,7 @@ Happy Coding!
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/harshamanickam123/leetcode-practice/tree/main/0050-powx-n/) | Medium |
+| [0069-sqrtx](https://github.com/harshamanickam123/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
@@ -284,6 +285,7 @@ Happy Coding!
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/harshamanickam123/leetcode-practice/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/harshamanickam123/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -430,4 +432,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/harshamanickam123/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
