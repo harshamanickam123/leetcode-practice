@@ -202,6 +202,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/0013-roman-to-integer/) | Easy |
+| [0050-powx-n](https://github.com/harshamanickam123/leetcode-practice/tree/main/0050-powx-n/) | Medium |
 | [0070-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
@@ -315,6 +316,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/harshamanickam123/leetcode-practice/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0050-powx-n](https://github.com/harshamanickam123/leetcode-practice/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
