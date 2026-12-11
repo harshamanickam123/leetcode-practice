@@ -122,6 +122,7 @@ Happy Coding!
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -378,6 +379,7 @@ Happy Coding!
 | [2563-count-the-number-of-fair-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshamanickam123/leetcode-practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
