@@ -213,6 +213,7 @@ Happy Coding!
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2413-smallest-even-multiple](https://github.com/harshamanickam123/leetcode-practice/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2652-sum-multiples](https://github.com/harshamanickam123/leetcode-practice/tree/main/2652-sum-multiples/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
@@ -266,6 +267,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
@@ -294,6 +296,7 @@ Happy Coding!
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
+| [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshamanickam123/leetcode-practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
