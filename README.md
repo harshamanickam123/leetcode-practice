@@ -189,6 +189,7 @@ Happy Coding!
 | [0190-reverse-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/0190-reverse-bits/) | Easy |
 | [0260-single-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,6 +226,7 @@ Happy Coding!
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2652-sum-multiples](https://github.com/harshamanickam123/leetcode-practice/tree/main/2652-sum-multiples/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
+| [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
