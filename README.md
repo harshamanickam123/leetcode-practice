@@ -229,6 +229,7 @@ Happy Coding!
 | [2413-smallest-even-multiple](https://github.com/harshamanickam123/leetcode-practice/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [2651-calculate-delayed-arrival-time](https://github.com/harshamanickam123/leetcode-practice/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [2652-sum-multiples](https://github.com/harshamanickam123/leetcode-practice/tree/main/2652-sum-multiples/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
