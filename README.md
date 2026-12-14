@@ -230,6 +230,7 @@ Happy Coding!
 | [0367-valid-perfect-square](https://github.com/harshamanickam123/leetcode-practice/tree/main/0367-valid-perfect-square/) | Easy |
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0728-self-dividing-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/harshamanickam123/leetcode-practice/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
