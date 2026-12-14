@@ -95,6 +95,7 @@ Happy Coding!
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
@@ -165,6 +166,7 @@ Happy Coding!
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harshamanickam123/leetcode-practice/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshamanickam123/leetcode-practice/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -441,6 +443,7 @@ Happy Coding!
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
