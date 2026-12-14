@@ -1,10 +1,10 @@
 class Solution:
     def alternateDigitSum(self, n: int) -> int:
-        a=str(n)
-        v=0
-        for i in range(len(a)):
-            if i%2==0:
-                v+=int(a[i])
-            else:
-                v-=int(a[i])
-        return v
+        a=0
+        s=1
+        while n>0:
+            d=n%10
+            a+=s*d
+            s=s*-1
+            n//=10
+        return a*s*-1
