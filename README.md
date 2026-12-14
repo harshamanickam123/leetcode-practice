@@ -243,6 +243,7 @@ Happy Coding!
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/harshamanickam123/leetcode-practice/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [2652-sum-multiples](https://github.com/harshamanickam123/leetcode-practice/tree/main/2652-sum-multiples/) | Easy |
+| [3099-harshad-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/3099-harshad-number/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
