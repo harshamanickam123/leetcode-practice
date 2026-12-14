@@ -119,6 +119,7 @@ Happy Coding!
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
