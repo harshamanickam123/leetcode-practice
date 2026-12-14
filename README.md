@@ -119,6 +119,7 @@ Happy Coding!
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -319,6 +320,7 @@ Happy Coding!
 | [0229-majority-element-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0229-majority-element-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
+| [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
@@ -463,4 +465,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/harshamanickam123/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
 <!---LeetCode Topics End-->
