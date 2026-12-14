@@ -169,6 +169,7 @@ Happy Coding!
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
@@ -292,6 +293,7 @@ Happy Coding!
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -325,6 +327,7 @@ Happy Coding!
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
@@ -474,4 +477,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 <!---LeetCode Topics End-->
