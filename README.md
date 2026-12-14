@@ -250,6 +250,7 @@ Happy Coding!
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
+| [3908-valid-digit-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/3908-valid-digit-number/) | Easy |
 | [3959-check-good-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/3959-check-good-integer/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
