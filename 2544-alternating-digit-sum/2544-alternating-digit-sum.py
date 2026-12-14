@@ -1,7 +1,7 @@
 class Solution:
     def alternateDigitSum(self, n: int) -> int:
-        a=0
-        s=1
+        a=0#answer
+        s=1#sign
         while n>0:
             d=n%10
             a+=s*d
