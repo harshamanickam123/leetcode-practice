@@ -198,6 +198,7 @@ Happy Coding!
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/harshamanickam123/leetcode-practice/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
 | [3978-unique-middle-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3978-unique-middle-element/) | Easy |
 ## Divide and Conquer
@@ -444,6 +445,7 @@ Happy Coding!
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [3959-check-good-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/3959-check-good-integer/) | Easy |
 ## Floyd's Cycle Finding Algorithm
