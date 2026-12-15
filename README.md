@@ -119,6 +119,7 @@ Happy Coding!
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0709-to-lower-case](https://github.com/harshamanickam123/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1078-occurrences-after-bigram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1078-occurrences-after-bigram/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
