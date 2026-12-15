@@ -211,6 +211,7 @@ Happy Coding!
 | [0190-reverse-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/0190-reverse-bits/) | Easy |
 | [0260-single-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0260-single-number-iii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1009-complement-of-base-10-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 ## Stack
