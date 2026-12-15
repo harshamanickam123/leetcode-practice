@@ -98,6 +98,7 @@ Happy Coding!
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2395-find-subarrays-with-equal-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
@@ -129,6 +130,7 @@ Happy Coding!
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/harshamanickam123/leetcode-practice/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -464,6 +466,7 @@ Happy Coding!
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
