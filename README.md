@@ -132,6 +132,7 @@ Happy Coding!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/harshamanickam123/leetcode-practice/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -189,6 +190,7 @@ Happy Coding!
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
+| [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshamanickam123/leetcode-practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
