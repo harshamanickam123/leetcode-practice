@@ -244,6 +244,7 @@ Happy Coding!
 | [0628-maximum-product-of-three-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0728-self-dividing-numbers/) | Easy |
+| [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/harshamanickam123/leetcode-practice/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -271,6 +272,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -279,6 +281,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +290,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,6 +367,7 @@ Happy Coding!
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshamanickam123/leetcode-practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
