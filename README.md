@@ -201,6 +201,7 @@ Happy Coding!
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/harshamanickam123/leetcode-practice/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
 | [3978-unique-middle-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3978-unique-middle-element/) | Easy |
 ## Divide and Conquer
@@ -375,6 +376,7 @@ Happy Coding!
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshamanickam123/leetcode-practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
