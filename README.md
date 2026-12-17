@@ -181,6 +181,7 @@ Happy Coding!
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1991-find-the-middle-index-in-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -477,6 +478,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshamanickam123/leetcode-practice/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [1991-find-the-middle-index-in-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/harshamanickam123/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
