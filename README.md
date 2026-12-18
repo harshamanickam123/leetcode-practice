@@ -137,6 +137,7 @@ Happy Coding!
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
+| [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
