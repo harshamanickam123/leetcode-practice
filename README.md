@@ -214,6 +214,7 @@ Happy Coding!
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/harshamanickam123/leetcode-practice/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/harshamanickam123/leetcode-practice/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
@@ -291,6 +292,7 @@ Happy Coding!
 | [3099-harshad-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/3099-harshad-number/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
