@@ -195,6 +195,7 @@ Happy Coding!
 | [1991-find-the-middle-index-in-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2057-smallest-index-with-equal-value](https://github.com/harshamanickam123/leetcode-practice/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
