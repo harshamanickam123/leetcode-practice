@@ -138,6 +138,7 @@ Happy Coding!
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
@@ -202,6 +203,7 @@ Happy Coding!
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/harshamanickam123/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -566,4 +568,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->
