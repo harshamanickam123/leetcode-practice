@@ -112,6 +112,7 @@ Happy Coding!
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/harshamanickam123/leetcode-practice/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/harshamanickam123/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3866-first-unique-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3866-first-unique-even-element/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,6 +235,7 @@ Happy Coding!
 | [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/harshamanickam123/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3866-first-unique-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3866-first-unique-even-element/) | Easy |
 | [3895-count-digit-appearances](https://github.com/harshamanickam123/leetcode-practice/tree/main/3895-count-digit-appearances/) | Medium |
 | [3978-unique-middle-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3978-unique-middle-element/) | Easy |
 ## Divide and Conquer
@@ -545,6 +547,7 @@ Happy Coding!
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
+| [3866-first-unique-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3866-first-unique-even-element/) | Easy |
 | [3978-unique-middle-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3978-unique-middle-element/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
