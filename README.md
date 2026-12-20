@@ -222,6 +222,7 @@ Happy Coding!
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/harshamanickam123/leetcode-practice/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
+| [3285-find-indices-of-stable-mountains](https://github.com/harshamanickam123/leetcode-practice/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
