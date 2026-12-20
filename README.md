@@ -149,6 +149,7 @@ Happy Coding!
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3582-generate-tag-for-video-caption](https://github.com/harshamanickam123/leetcode-practice/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/harshamanickam123/leetcode-practice/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshamanickam123/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -509,6 +510,7 @@ Happy Coding!
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3582-generate-tag-for-video-caption](https://github.com/harshamanickam123/leetcode-practice/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/harshamanickam123/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/harshamanickam123/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
