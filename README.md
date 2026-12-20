@@ -96,6 +96,7 @@ Happy Coding!
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1002-find-common-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1002-find-common-characters/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/harshamanickam123/leetcode-practice/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -186,6 +187,7 @@ Happy Coding!
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1002-find-common-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1002-find-common-characters/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/harshamanickam123/leetcode-practice/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshamanickam123/leetcode-practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
