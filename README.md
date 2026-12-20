@@ -202,6 +202,7 @@ Happy Coding!
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2057-smallest-index-with-equal-value](https://github.com/harshamanickam123/leetcode-practice/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/harshamanickam123/leetcode-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -256,6 +257,7 @@ Happy Coding!
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/harshamanickam123/leetcode-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -493,6 +495,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/harshamanickam123/leetcode-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
