@@ -200,6 +200,7 @@ Happy Coding!
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/harshamanickam123/leetcode-practice/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
@@ -509,6 +510,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/harshamanickam123/leetcode-practice/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/harshamanickam123/leetcode-practice/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
