@@ -1,9 +1,5 @@
 class Solution:
     def findNonMinOrMax(self, nums: List[int]) -> int:
-        mx=max(nums)
-        mn=min(nums)
-        for i in nums:
-            if i!=mx and i!=mn:
-                return i
-        else:
+        if len(nums)<3:
             return -1
+        return sorted(nums[:3])[1]
