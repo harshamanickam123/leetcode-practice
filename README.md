@@ -234,6 +234,7 @@ Happy Coding!
 | [2733-neither-minimum-nor-maximum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshamanickam123/leetcode-practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [2951-find-the-peaks](https://github.com/harshamanickam123/leetcode-practice/tree/main/2951-find-the-peaks/) | Easy |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/harshamanickam123/leetcode-practice/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
@@ -604,4 +605,8 @@ Happy Coding!
 | [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2951-find-the-peaks](https://github.com/harshamanickam123/leetcode-practice/tree/main/2951-find-the-peaks/) | Easy |
 <!---LeetCode Topics End-->
