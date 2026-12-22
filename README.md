@@ -108,6 +108,7 @@ Happy Coding!
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/harshamanickam123/leetcode-practice/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -151,6 +152,7 @@ Happy Coding!
 | [3019-number-of-changing-keys](https://github.com/harshamanickam123/leetcode-practice/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3582-generate-tag-for-video-caption](https://github.com/harshamanickam123/leetcode-practice/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
@@ -374,6 +376,7 @@ Happy Coding!
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
@@ -417,6 +420,7 @@ Happy Coding!
 | [2733-neither-minimum-nor-maximum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshamanickam123/leetcode-practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/harshamanickam123/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -555,6 +559,7 @@ Happy Coding!
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3866-first-unique-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3866-first-unique-even-element/) | Easy |
 | [3978-unique-middle-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3978-unique-middle-element/) | Easy |
