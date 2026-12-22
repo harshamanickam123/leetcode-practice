@@ -134,6 +134,7 @@ Happy Coding!
 | [1078-occurrences-after-bigram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1078-occurrences-after-bigram/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+| [1528-shuffle-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1528-shuffle-string/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -197,6 +198,7 @@ Happy Coding!
 | [1313-decompress-run-length-encoded-list](https://github.com/harshamanickam123/leetcode-practice/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harshamanickam123/leetcode-practice/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1470-shuffle-the-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1470-shuffle-the-array/) | Easy |
+| [1528-shuffle-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1528-shuffle-string/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshamanickam123/leetcode-practice/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/1748-sum-of-unique-elements/) | Easy |
