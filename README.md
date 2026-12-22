@@ -127,6 +127,7 @@ Happy Coding!
 | [0301-remove-invalid-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0709-to-lower-case](https://github.com/harshamanickam123/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
+| [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
 | [1002-find-common-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -591,6 +592,7 @@ Happy Coding!
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->
