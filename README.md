@@ -135,6 +135,7 @@ Happy Coding!
 | [1071-greatest-common-divisor-of-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1078-occurrences-after-bigram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1078-occurrences-after-bigram/) | Easy |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/harshamanickam123/leetcode-practice/tree/main/1347-minimum-number-of-steps-to-make-two-strings-anagram/) | Medium |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1528-shuffle-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1528-shuffle-string/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -546,6 +547,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/0724-find-pivot-index/) | Easy |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshamanickam123/leetcode-practice/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/harshamanickam123/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
