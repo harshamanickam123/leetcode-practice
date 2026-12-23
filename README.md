@@ -140,6 +140,7 @@ Happy Coding!
 | [1528-shuffle-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1528-shuffle-string/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1759-count-number-of-homogenous-substrings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1759-count-number-of-homogenous-substrings/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
@@ -315,6 +316,7 @@ Happy Coding!
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshamanickam123/leetcode-practice/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/harshamanickam123/leetcode-practice/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1759-count-number-of-homogenous-substrings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1759-count-number-of-homogenous-substrings/) | Medium |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
