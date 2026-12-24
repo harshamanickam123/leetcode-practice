@@ -154,6 +154,7 @@ Happy Coding!
 | [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
@@ -292,6 +293,7 @@ Happy Coding!
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/harshamanickam123/leetcode-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/harshamanickam123/leetcode-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -551,6 +553,7 @@ Happy Coding!
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/harshamanickam123/leetcode-practice/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
