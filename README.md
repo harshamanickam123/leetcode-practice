@@ -157,6 +157,7 @@ Happy Coding!
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/harshamanickam123/leetcode-practice/tree/main/3019-number-of-changing-keys/) | Easy |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/harshamanickam123/leetcode-practice/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -543,6 +544,7 @@ Happy Coding!
 | [2180-count-integers-with-even-digit-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/harshamanickam123/leetcode-practice/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3582-generate-tag-for-video-caption](https://github.com/harshamanickam123/leetcode-practice/tree/main/3582-generate-tag-for-video-caption/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/3701-compute-alternating-sum/) | Easy |
