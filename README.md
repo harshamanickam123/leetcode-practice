@@ -131,6 +131,7 @@ Happy Coding!
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0709-to-lower-case](https://github.com/harshamanickam123/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
 | [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
+| [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1002-find-common-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/1002-find-common-characters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -289,6 +290,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/harshamanickam123/leetcode-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -529,6 +531,7 @@ Happy Coding!
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/harshamanickam123/leetcode-practice/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
@@ -548,6 +551,7 @@ Happy Coding!
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/harshamanickam123/leetcode-practice/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/harshamanickam123/leetcode-practice/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
