@@ -200,6 +200,7 @@ Happy Coding!
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0896-monotonic-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0896-monotonic-array/) | Easy |
@@ -290,6 +291,7 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -551,6 +553,7 @@ Happy Coding!
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/harshamanickam123/leetcode-practice/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/harshamanickam123/leetcode-practice/tree/main/1920-build-array-from-permutation/) | Easy |
