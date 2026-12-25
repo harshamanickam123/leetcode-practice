@@ -214,6 +214,7 @@ Happy Coding!
 | [1289-minimum-falling-path-sum-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1289-minimum-falling-path-sum-ii/) | Hard |
 | [1313-decompress-run-length-encoded-list](https://github.com/harshamanickam123/leetcode-practice/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harshamanickam123/leetcode-practice/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/harshamanickam123/leetcode-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/1470-shuffle-the-array/) | Easy |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/harshamanickam123/leetcode-practice/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1528-shuffle-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1528-shuffle-string/) | Easy |
@@ -294,6 +295,7 @@ Happy Coding!
 | [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/harshamanickam123/leetcode-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/harshamanickam123/leetcode-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/harshamanickam123/leetcode-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -555,6 +557,7 @@ Happy Coding!
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/harshamanickam123/leetcode-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1688-count-of-matches-in-tournament](https://github.com/harshamanickam123/leetcode-practice/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/harshamanickam123/leetcode-practice/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harshamanickam123/leetcode-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
