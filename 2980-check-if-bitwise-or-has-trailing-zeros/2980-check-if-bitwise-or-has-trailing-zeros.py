@@ -1,9 +1,7 @@
 class Solution:
     def hasTrailingZeros(self, nums: List[int]) -> bool:
-        c=0
-        for i in nums:
-            if i%2==0:
-                c+=1
-            if c==2:
-                return True
+        for i in range(len(nums)):
+            for j in range(i+1,len(nums)):
+                if (nums[i] |nums[j]) %2==0:
+                    return True
         return False
