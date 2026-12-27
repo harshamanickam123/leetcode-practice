@@ -254,6 +254,7 @@ Happy Coding!
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2951-find-the-peaks](https://github.com/harshamanickam123/leetcode-practice/tree/main/2951-find-the-peaks/) | Easy |
 | [2974-minimum-number-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/2974-minimum-number-game/) | Easy |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/harshamanickam123/leetcode-practice/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/harshamanickam123/leetcode-practice/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/harshamanickam123/leetcode-practice/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -287,6 +288,7 @@ Happy Coding!
 | [0476-number-complement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0476-number-complement/) | Easy |
 | [1009-complement-of-base-10-integer](https://github.com/harshamanickam123/leetcode-practice/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/harshamanickam123/leetcode-practice/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/harshamanickam123/leetcode-practice/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3750-minimum-number-of-flips-to-reverse-binary-string/) | Easy |
 ## Stack
