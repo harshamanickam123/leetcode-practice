@@ -5,9 +5,7 @@ class Solution:
             if len(i)==1 or len(i)==2:
                 s+=i.lower()
             else:
-                a=i[0].capitalize()
-                b=i[1:].lower()
-                c=a+b
-                s+=c
+                a=i.title()
+                s+=a
             s+=" "
         return s.strip()
