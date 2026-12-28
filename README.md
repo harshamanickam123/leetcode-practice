@@ -129,6 +129,7 @@ Happy Coding!
 | [0171-excel-sheet-column-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/harshamanickam123/leetcode-practice/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0520-detect-capital](https://github.com/harshamanickam123/leetcode-practice/tree/main/0520-detect-capital/) | Easy |
 | [0709-to-lower-case](https://github.com/harshamanickam123/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
 | [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
