@@ -109,6 +109,7 @@ Happy Coding!
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3120-count-the-number-of-special-characters-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
@@ -162,6 +163,7 @@ Happy Coding!
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/harshamanickam123/leetcode-practice/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/harshamanickam123/leetcode-practice/tree/main/3019-number-of-changing-keys/) | Easy |
+| [3120-count-the-number-of-special-characters-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/harshamanickam123/leetcode-practice/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
