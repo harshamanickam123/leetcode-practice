@@ -165,6 +165,7 @@ Happy Coding!
 | [2185-counting-words-with-a-given-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/harshamanickam123/leetcode-practice/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2418-sort-the-people](https://github.com/harshamanickam123/leetcode-practice/tree/main/2418-sort-the-people/) | Easy |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2496-maximum-value-of-a-string-in-an-array/) | Easy |
@@ -425,6 +426,7 @@ Happy Coding!
 | ------- | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/harshamanickam123/leetcode-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/harshamanickam123/leetcode-practice/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [2600-k-items-with-the-maximum-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/2600-k-items-with-the-maximum-sum/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -674,5 +676,6 @@ Happy Coding!
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/harshamanickam123/leetcode-practice/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2951-find-the-peaks](https://github.com/harshamanickam123/leetcode-practice/tree/main/2951-find-the-peaks/) | Easy |
 <!---LeetCode Topics End-->
