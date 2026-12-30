@@ -174,6 +174,7 @@ Happy Coding!
 | [3146-permutation-difference-between-two-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/harshamanickam123/leetcode-practice/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -191,6 +192,7 @@ Happy Coding!
 | [0076-minimum-window-substring](https://github.com/harshamanickam123/leetcode-practice/tree/main/0076-minimum-window-substring/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
