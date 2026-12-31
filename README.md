@@ -114,6 +114,7 @@ Happy Coding!
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/harshamanickam123/leetcode-practice/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3668-restore-finishing-order](https://github.com/harshamanickam123/leetcode-practice/tree/main/3668-restore-finishing-order/) | Easy |
@@ -177,6 +178,7 @@ Happy Coding!
 | [3210-find-the-encrypted-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3210-find-the-encrypted-string/) | Easy |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3340-check-balanced-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/3340-check-balanced-string/) | Easy |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/harshamanickam123/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3582-generate-tag-for-video-caption](https://github.com/harshamanickam123/leetcode-practice/tree/main/3582-generate-tag-for-video-caption/) | Easy |
@@ -630,6 +632,7 @@ Happy Coding!
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2404-most-frequent-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/2404-most-frequent-even-element/) | Easy |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshamanickam123/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3663-find-the-least-frequent-digit](https://github.com/harshamanickam123/leetcode-practice/tree/main/3663-find-the-least-frequent-digit/) | Easy |
 | [3866-first-unique-even-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/3866-first-unique-even-element/) | Easy |
