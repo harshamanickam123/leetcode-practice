@@ -105,6 +105,7 @@ Happy Coding!
 | [1796-second-largest-digit-in-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshamanickam123/leetcode-practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -161,6 +162,7 @@ Happy Coding!
 | [2000-reverse-prefix-of-word](https://github.com/harshamanickam123/leetcode-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/harshamanickam123/leetcode-practice/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshamanickam123/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshamanickam123/leetcode-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
