@@ -678,4 +678,8 @@ Happy Coding!
 | ------- | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/harshamanickam123/leetcode-practice/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2951-find-the-peaks](https://github.com/harshamanickam123/leetcode-practice/tree/main/2951-find-the-peaks/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/harshamanickam123/leetcode-practice/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
