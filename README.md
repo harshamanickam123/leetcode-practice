@@ -93,6 +93,7 @@ Happy Coding!
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/harshamanickam123/leetcode-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0496-next-greater-element-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0884-uncommon-words-from-two-sentences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
@@ -137,6 +138,7 @@ Happy Coding!
 | [0520-detect-capital](https://github.com/harshamanickam123/leetcode-practice/tree/main/0520-detect-capital/) | Easy |
 | [0551-student-attendance-record-i](https://github.com/harshamanickam123/leetcode-practice/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0709-to-lower-case](https://github.com/harshamanickam123/leetcode-practice/tree/main/0709-to-lower-case/) | Easy |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0796-rotate-string](https://github.com/harshamanickam123/leetcode-practice/tree/main/0796-rotate-string/) | Easy |
 | [0844-backspace-string-compare](https://github.com/harshamanickam123/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [0884-uncommon-words-from-two-sentences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
@@ -221,6 +223,7 @@ Happy Coding!
 | [0682-baseball-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/harshamanickam123/leetcode-practice/tree/main/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0896-monotonic-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0896-monotonic-array/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/harshamanickam123/leetcode-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
@@ -453,6 +456,7 @@ Happy Coding!
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/harshamanickam123/leetcode-practice/tree/main/0367-valid-perfect-square/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [1201-ugly-number-iii](https://github.com/harshamanickam123/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/harshamanickam123/leetcode-practice/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -465,6 +469,7 @@ Happy Coding!
 | [0347-top-k-frequent-elements](https://github.com/harshamanickam123/leetcode-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/harshamanickam123/leetcode-practice/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/harshamanickam123/leetcode-practice/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/harshamanickam123/leetcode-practice/tree/main/1508-range-sum-of-sorted-subarray-sums/) | Medium |
 | [1859-sorting-the-sentence](https://github.com/harshamanickam123/leetcode-practice/tree/main/1859-sorting-the-sentence/) | Easy |
@@ -487,6 +492,7 @@ Happy Coding!
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
 | [0509-fibonacci-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/harshamanickam123/leetcode-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/harshamanickam123/leetcode-practice/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1025-divisor-game](https://github.com/harshamanickam123/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshamanickam123/leetcode-practice/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
@@ -510,6 +516,7 @@ Happy Coding!
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/harshamanickam123/leetcode-practice/tree/main/0014-longest-common-prefix/) | Easy |
 | [0139-word-break](https://github.com/harshamanickam123/leetcode-practice/tree/main/0139-word-break/) | Medium |
+| [0792-number-of-matching-subsequences](https://github.com/harshamanickam123/leetcode-practice/tree/main/0792-number-of-matching-subsequences/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
