@@ -454,6 +454,7 @@ Happy Coding!
 | [0069-sqrtx](https://github.com/harshamanickam123/leetcode-practice/tree/main/0069-sqrtx/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harshamanickam123/leetcode-practice/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/harshamanickam123/leetcode-practice/tree/main/0162-find-peak-element/) | Medium |
+| [0278-first-bad-version](https://github.com/harshamanickam123/leetcode-practice/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/harshamanickam123/leetcode-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshamanickam123/leetcode-practice/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/harshamanickam123/leetcode-practice/tree/main/0367-valid-perfect-square/) | Easy |
@@ -694,4 +695,8 @@ Happy Coding!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/harshamanickam123/leetcode-practice/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/harshamanickam123/leetcode-practice/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
